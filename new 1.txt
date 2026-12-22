@@ -1,0 +1,16 @@
+Angular
+
+Standalone Components
+Data Binding - Interpolation,Attribute Binding, Event Binding, Two way binding
+Routing - RouterOutlet,RouterLink
+Routing - navigate,navigatebyurl
+Routing - Route Parameters, query parameters, Child routes
+Routing - Eager loading, lazy loading, preloading
+Route Guards - CanActivate, CanDeactivate, CanActivateChild, CanMatch
+Directives - Attribute(ngclass,ngstyle,ngmodel), structural(*ngif,*ngfor,*ngswitch)
+Control flow statements - @if,@else,@else if,@for,@empty,@switch
+Template expression , $event(input,click,keyup,keyup.enter),Template variable #variableName with @ViewChild decorator
+Signals - Create,Read,Set,Update
+Signals - Computed,readonly,effect
+Signals - Input,Output,Model,Service using signal,ViewChild
+
